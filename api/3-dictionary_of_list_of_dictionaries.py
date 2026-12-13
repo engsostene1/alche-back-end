@@ -5,7 +5,7 @@ import requests
 
 
 if __name__ == "__main__":
-    """Fetch all employees and their TODOs, write to todo_all_employees.json."""
+    """Fetch all employees and TODOs, write to todo_all_employees.json."""
     base_url = "https://jsonplaceholder.typicode.com"
 
     users = requests.get("{}/users".format(base_url)).json()
